@@ -235,9 +235,11 @@ local function toggleOnOff()
 end
 
 local function toggleSafetyMode()
-	safetyMode = not safetyMode
-	if not safetyMode then
-		resetSafetyShutdown()
+	if false then
+		safetyMode = not safetyMode
+		if not safetyMode then
+			resetSafetyShutdown()
+		end
 	end
 end
 
@@ -390,10 +392,10 @@ local function draw()
 		end
 	end
 
-	resourceBox(1, 'Coolant', coolPct, colors.lightBlue)
-	resourceBox(2, 'Fuel', fuelPct, colors.gray)
-	resourceBox(3, 'Heated Coolant', hotPct, colors.pink)
-	resourceBox(4, 'Waste', wastePct, colors.brown)
+	resourceBox(1, 'Liquido de Refrigeração', coolPct, colors.lightBlue)
+	resourceBox(2, 'Combustível', fuelPct, colors.gray)
+	resourceBox(3, 'Vapor', hotPct, colors.pink)
+	resourceBox(4, 'Desperdício', wastePct, colors.brown)
 
 	local rightHeight = h
 	local topH = floor(rightHeight / 2)
@@ -439,8 +441,8 @@ local function draw()
 	local infoY = topY + btnH + 1
 	local dispTemp = convertTemp(temp)
 	local lines = {
-		'Heat Rate: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
-		'Damage: ' .. (dmg and (round(dmg) .. '%') or 'n/a'),
+		'Taxa de Aquec..: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
+		'Dano: ' .. (dmg and (round(dmg) .. '%') or 'n/a'),
 		'Temp: ' .. (dispTemp and (fmt(dispTemp) .. DEG .. TEMP_UNIT) or 'n/a')
 	}
 	for i, l in ipairs(lines) do
@@ -456,7 +458,7 @@ local function draw()
 	local safetyBtnHeight = 3
 	local safetyBtnY = topY + topH - bottomPadding - safetyBtnHeight
 	if safetyBtnY >= infoY + #lines then
-		local safetyLabel = 'Safety Mode'
+		local safetyLabel = 'Modo Seguro'
 		local sColor = safetyMode and colors.lime or colors.red
 		local btnX = rightX + 1
 		local btnW = rightW - 2
