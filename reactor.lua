@@ -392,10 +392,10 @@ local function draw()
 		end
 	end
 
-	resourceBox(1, 'Liquido de Refrigeração', coolPct, colors.lightBlue)
-	resourceBox(2, 'Combustível', fuelPct, colors.gray)
+	resourceBox(1, 'Liquido de Refrigeracao', coolPct, colors.lightBlue)
+	resourceBox(2, 'Combustivel', fuelPct, colors.gray)
 	resourceBox(3, 'Vapor', hotPct, colors.pink)
-	resourceBox(4, 'Desperdício', wastePct, colors.brown)
+	resourceBox(4, 'Desperdicio', wastePct, colors.brown)
 
 	local rightHeight = h
 	local topH = floor(rightHeight / 2)
@@ -441,7 +441,7 @@ local function draw()
 	local infoY = topY + btnH + 1
 	local dispTemp = convertTemp(temp)
 	local lines = {
-		'Taxa de Aquec..: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
+		'TX Aquecimento: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
 		'Dano: ' .. (dmg and (round(dmg) .. '%') or 'n/a'),
 		'Temp: ' .. (dispTemp and (fmt(dispTemp) .. DEG .. TEMP_UNIT) or 'n/a')
 	}
@@ -498,7 +498,7 @@ local function draw()
 	term.setCursorPos(rightX + 1, titleY)
 	term.setTextColor(colors.white)
 	term.setBackgroundColor(colors.black)
-	term.write('Burn Rate')
+	term.write('TX Queima')
 	local brDisp, brMaxDisp = br or 0, (brMax and round(brMax)) or 0
 	local brStr = brDisp .. '/' .. brMaxDisp .. ' mB/t'
 	local minAfterTitle = rightX + 11
