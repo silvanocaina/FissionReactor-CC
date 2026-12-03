@@ -28,8 +28,8 @@ return {
 	-- Auto-restart thresholds after non-high danger shutdown
 	SAFETY_RESTART_COOLANT_MIN = 15, -- %
 	SAFETY_RESTART_FUEL_MIN = 5,     -- %
-	SAFETY_RESTART_HEATED_MAX = 99,  -- %
-	SAFETY_RESTART_WASTE_MAX = 99,   -- %
+	SAFETY_RESTART_HEATED_MAX = 95,  -- %
+	SAFETY_RESTART_WASTE_MAX = 95,   -- %
 	SAFETY_RESTART_DMG_MAX = 20,     -- %
 	-- If omitted, reactor uses SAFETY_TEMP_F
 	-- SAFETY_RESTART_TEMP_MAX = 5000,
