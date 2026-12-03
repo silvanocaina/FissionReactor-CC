@@ -3,7 +3,7 @@ return {
 	REFRESH_INTERVAL = 0.05,
 
 	-- Temperature display unit (true = Fahrenheit, false = Celsius)
-	TEMP_IN_F = true,
+	TEMP_IN_F = false,
 
 	-- Wireless modem mode (true = receive data wirelessly, false = direct cable)
 	IS_WIRELESS = false,
