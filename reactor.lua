@@ -441,7 +441,7 @@ local function draw()
 	local infoY = topY + btnH + 1
 	local dispTemp = convertTemp(temp)
 	local lines = {
-		'TX Aquecimento: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
+		'TX Aqc: ' .. (heatRate and (fmt(heatRate) .. ' mB/t') or 'n/a'),
 		'Dano: ' .. (dmg and (round(dmg) .. '%') or 'n/a'),
 		'Temp: ' .. (dispTemp and (fmt(dispTemp) .. DEG .. TEMP_UNIT) or 'n/a')
 	}
